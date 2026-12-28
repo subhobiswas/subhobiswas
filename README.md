@@ -9,8 +9,14 @@
 I've spent 7+ years building web applications, APIs and SaaS platforms. I'm backend-focused (architecture, REST APIs, caching, cloud and DevOps) and comfortable building clean, responsive frontends too.
  
 - 🔭 Building backend APIs and microservices for a video streaming SaaS platform at [Muvi](https://muvi.com)
+- 🚀 Developed 5+ web applications and contributed to 10+ other projects
+- 🧩 Experienced in building CMS, LMS and custom systems
+- 🛒 Deep e-commerce background, including Shopify stores and Drupal Commerce
+- 💳 Integrated 10+ payment gateways (Stripe, PayPal, Razorpay and more)
+- 🔌 Integrated 20+ third-party services and self-hosted apps (Twilio, Meta, Zoom, Zoho and more)
+- 🐧 Deep knowledge of Linux servers, shell scripting, cloud and CI/CD
 - 🔐 Interested in web application security and penetration testing
-- 💳 Integrated 7+ payment gateways (Stripe, PayPal, Razorpay and more), plus Shopify, AWS SES and Twilio
+ 
  
 ## 🛠️ Tech Stack
  
