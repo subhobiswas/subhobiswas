@@ -1,139 +1,95 @@
-# 👋 Hi, I'm Subho Biswas
-
-### Senior Software Engineer | Backend & Full-Stack Developer
-
-\<p align="left">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&width=650&lines=7%2B+Years+of+Software+Engineering;Backend+Development+%7C+API+Architecture;Laravel+%7C+Node.js+%7C+Vue.js+%7C+React;Cloud+Engineering+%7C+AI+Integration](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=36BCF7\&width=650\&lines=7%2B+Years+of+Software+Engineering;Backend+Development+%7C+API+Architecture;Laravel+%7C+Node.js+%7C+Vue.js+%7C+React;Cloud+Engineering+%7C+AI+Integration)" alt="Typing SVG" />
-\</p>
-
-\<p align="left">
-&#x20; \<a href="[https://github.com/subhobiswas](https://github.com/subhobiswas)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-subhobiswas-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-subhobiswas-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=subhobiswas&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=subhobiswas\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" />
-\</p>
-
----
-
-## 👨‍💻 About Me
-
-I'm a software engineer with **7+ years of professional experience** building web applications, backend systems, REST APIs, and cloud-based solutions.
-
-My core expertise is in **PHP, Laravel, Node.js, and backend engineering**, with hands-on experience in frontend development using Vue.js and React.
-
-Throughout my career, I've worked on developing scalable applications, integrating third-party services, optimizing database performance, designing application architecture, and deploying production applications.
-
-I enjoy exploring new technologies, understanding how systems work internally, and finding better ways to solve engineering problems.
-
-- 🔹 Experienced in backend architecture and full-stack development.
-- 🔹 Passionate about clean code and maintainable software.
-- 🔹 Interested in system design, scalability, and performance optimization.
-- 🔹 Exploring AI integration and locally hosted Large Language Models.
-- 🔹 Always learning and experimenting with modern technologies.
-
----
-
-## 🛠️ Technical Skills
-
-### Backend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,nodejs,express,python,fastapi](https://skillicons.dev/icons?i=php,laravel,nodejs,express,python,fastapi)" />
-\</p>
-
-`PHP` `Laravel` `Node.js` `Express.js` `REST APIs` `MVC` `Microservices` `WebSockets` `Authentication` `RBAC`
-
-### Frontend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,vue,react,bootstrap](https://skillicons.dev/icons?i=html,css,js,ts,vue,react,bootstrap)" />
-\</p>
-
-`JavaScript` `Vue.js` `React.js` `HTML5` `CSS3` `Bootstrap` `Component Architecture`
-
-### Database & Storage
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis)" />
-\</p>
-
-`MySQL` `PostgreSQL` `MongoDB` `Redis` `Database Design` `Query Optimization` `Indexing`
-
-### Cloud & DevOps
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,linux,git,github,nginx,apache](https://skillicons.dev/icons?i=aws,docker,linux,git,github,nginx,apache)" />
-\</p>
-
-`AWS EC2` `AWS S3` `Load Balancing` `Docker` `Linux` `CI/CD` `Apache` `Server Administration`
-
-### AI & Emerging Technologies
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,pytorch](https://skillicons.dev/icons?i=python,pytorch)" /> \</p>
-
-`Ollama` `Qwen` `DeepSeek` `Local LLMs` `AI API Integration` `FastAPI` `AI Automation`
-
----
-
-## ⚙️ Engineering Expertise
-
-| Area                     | Expertise                                                 |
-| ------------------------ | --------------------------------------------------------- |
-| Backend Engineering      | Scalable APIs, MVC, authentication, authorization         |
-| Application Architecture | Modular architecture, microservices, design patterns      |
-| Database Engineering     | Schema design, query optimization, indexing               |
-| Performance              | Caching, Redis, queues, application optimization          |
-| Integrations             | Payment gateways, external APIs, real-time communication  |
-| Infrastructure           | AWS, Docker, Linux, CI/CD                                 |
-| AI Engineering           | LLM integration, local AI models, AI-powered applications |
-
----
-
-## 📚 Currently Exploring
-
-- Advanced Node.js and Express.js architecture.
-- React.js and modern frontend development.
-- Microservices and distributed systems.
-- System design and scalable application architecture.
-- Python and FastAPI.
-- Local LLM deployment and AI-powered applications.
-
----
-
-## 📊 GitHub Analytics
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=subhobiswas&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=subhobiswas\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=subhobiswas&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=subhobiswas\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" /> \</p>
-
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=subhobiswas&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=subhobiswas\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
-
----
-
-## 📈 Contribution Activity
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=subhobiswas&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=subhobiswas\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="Contribution Graph" />
-\</p>
-
----
-
+# Hi, I'm Subho Biswas 👋
+ 
+**Senior Software Engineer · Full-Stack Developer · PHP/Laravel & Node.js**
+📍 Kolkata, India
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-subhobiswas1999-0A66C2?style=flat-square)](https://www.linkedin.com/in/subhobiswas1999)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:subhobiswas705971@gmail.com)
+ 
+I've spent 7+ years building web applications, APIs and SaaS platforms. I'm backend-focused (architecture, REST APIs, caching, cloud and DevOps) and comfortable building clean, responsive frontends too.
+ 
+- 🔭 Building backend APIs and microservices for a video streaming SaaS platform at [Muvi](https://muvi.com)
+- 🔐 Interested in web application security and penetration testing
+- 💳 Integrated 7+ payment gateways (Stripe, PayPal, Razorpay and more), plus Shopify, AWS SES and Twilio
+ 
+## 🛠️ Tech Stack
+ 
+**Backend**
+ 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
+![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=flat-square&logo=drupal&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+ 
+**Frontend**
+ 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+ 
+**Data, caching and messaging**
+ 
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+ 
+**Cloud and DevOps**
+ 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+ 
+**Security Testing: Scanning, Red Team and AI-Assisted**
+ 
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=flat-square)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square)
+![Nuclei](https://img.shields.io/badge/Nuclei-6C5CE7?style=flat-square)
+![Nikto](https://img.shields.io/badge/Nikto-444444?style=flat-square)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
+![Hydra](https://img.shields.io/badge/Hydra-333333?style=flat-square)
+![sqlmap](https://img.shields.io/badge/sqlmap-B22222?style=flat-square)
+![Python Scripting](https://img.shields.io/badge/Python%20Scripting-3776AB?style=flat-square&logo=python&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![GPT](https://img.shields.io/badge/GPT-412991?style=flat-square)
+![Grok](https://img.shields.io/badge/Grok-000000?style=flat-square)
+![Cursor](https://img.shields.io/badge/Cursor-1A1A1A?style=flat-square&logo=cursor&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat-square)
+ 
+I use AI tools to help analyze scan results, write test scripts and draft reports. All security testing is done only on systems I'm authorized to test.
+ 
+## 🚀 Selected Work
+ 
+| Project | What it is | Built with |
+|---|---|---|
+| **[Muvi](https://muvi.com)** *(current)* | Video streaming SaaS platform: backend APIs, microservices and dashboards | PHP, Laravel, Node.js, Python, JavaScript, Microservices, REST APIs, Vue.js, React.js, MySQL, Redis, AWS, HTML, CSS |
+| **FeatureFans** | Live streaming and monetization platform | PHP, Laravel, React.js, MySQL, Redis, Pusher, REST APIs, CSS, Linux, Git |
+| **E-OS** | Student profile and application platform | PHP, Laravel, MySQL, Redis caching, jQuery, HTML, CSS, AWS |
+| **Isha Foundation Digital Platform** | Digital platform with fast search | Laravel, MySQL, MongoDB, Redis, Algolia, JavaScript, HTML, CSS, Git, CI/CD |
+| **Multi-Vendor E-commerce** | Mobile app API and web platform | PHP, Laravel, Drupal, MySQL, REST APIs, Payment Gateway, jQuery, HTML, CSS |
+| **Crypto Exchange** | Exchange with wallet and security modules | PHP, Laravel, MySQL, Wallet APIs, Security modules, jQuery, HTML, CSS |
+| **Advocate Community System** | Community system for advocates, with notifications | PHP, Laravel, PostgreSQL, Notifications, jQuery, HTML, CSS |
+| **[openSIS](https://github.com/OS4ED/openSIS-Classic)** | Contributed to this student information system: Google Meet integration, progress reports, PHP 8.1 migration | PHP, CodeIgniter, MySQL, JavaScript, HTML, CSS, Linux |
+ 
 ## 🤝 Let's Connect
-
-I'm always open to connecting with fellow developers, discussing software architecture, exploring new technologies, and collaborating on interesting engineering challenges.
-
-\<p align="left">
-&#x20; \<a href="[https://github.com/subhobiswas](https://github.com/subhobiswas)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<b>Building scalable systems. Exploring new technologies. Engineering better solutions.\</b>
-\</p>
+ 
+I'm happy to talk about Laravel, Node.js, API design and web security. Reach me on [LinkedIn](https://www.linkedin.com/in/subhobiswas1999) or by [email](mailto:subhobiswas705971@gmail.com).
+ 
